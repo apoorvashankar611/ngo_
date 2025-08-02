@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NGO - Home</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">Basti ki Pathshala Foundation</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#volunteer">Volunteer</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="text-center text-white bg-dark py-5">
+      <div class="container">
+        <h1>Basti ki Pathshala Foundation</h1>
+        <p class="lead">
+          We support underprivileged children and women through education and
+          empowerment programs.
+        </p>
+        <a href="#volunteer" class="btn btn-warning mt-3">Become a Volunteer</a>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">About Us</h2>
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p>
+              Basti ki Pathshala Foundation is a non-profit organization
+              committed to improving the lives of those in need. Our team is
+              made up of passionate volunteers who work on grassroots
+              initiatives in healthcare, education, and women empowerment.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <img
+              src="Screenshot 2025-08-02 212313.png"
+              class="img-fluid rounded"
+              alt="NGO work"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteer Form -->
+    <section id="volunteer" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Volunteer With Us</h2>
+        <form>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Full Name"
+                required
+              />
+            </div>
+            <div class="col-md-6 mb-3">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Email Address"
+                required
+              />
+            </div>
+            <div class="col-md-6 mb-3">
+              <input
+                type="tel"
+                class="form-control"
+                placeholder="Phone Number"
+                required
+              />
+            </div>
+            <div class="col-md-6 mb-3">
+              <select class="form-select" required>
+                <option selected disabled>Area of Interest</option>
+                <option>Teaching</option>
+                <option>Event Organization</option>
+                <option>Fundraising</option>
+              </select>
+            </div>
+          </div>
+          <div class="mb-3">
+            <textarea
+              class="form-control"
+              rows="4"
+              placeholder="Why do you want to volunteer?"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center py-3">
+      <p>&copy; 2025 Basti ki Pathshala Foundation. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
